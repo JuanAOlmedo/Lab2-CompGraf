@@ -7,3 +7,5 @@ Para ejecutarlo, compilar el proyecto con `make` y correr el ejecutable resultan
 
 La escena es configurable desde el archivo `escena.json`.
 Se permite activar aliasing, cambiar la resolución de la imagen, configurar la cantidad de hilos a usar en el renderizado y la posición de cada objeto y fuente de luz, así como sus colores.
+
+La imagen de arriba fue renderizada con 16 muestras por pixel, y con 2000x2000 píxeles. El archivo de escena para generarla es el que está en el repositorio.
