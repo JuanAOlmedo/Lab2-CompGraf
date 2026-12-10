@@ -104,16 +104,17 @@ Color Rayo::sombra(Interseccion inter) const {
 		// Solo calcular iluminación si la superficie apunta en dirección
 		// a la fuente de luz.
 		if (producto > 0) {
+			float atenuacion = 1 / (1 + 0.08 * distancia_luz + 0.005 * distancia_luz * distancia_luz);
 			Color oclusion_luz = l.oclusion(distancia_luz);
 
 			// Calcular luz difusa
-			color += oclusion_luz * material.difusa * luz->luz_difusa() * producto;
+			color += oclusion_luz * atenuacion * material.difusa * luz->luz_difusa() * producto;
 
 			// Calcular luz especular
 			Vector h = (direccion_a_luz - direccion).normal();
 			float producto_especular = powf(normal * h, COEFICIENTE_ESPECULAR);
 
-			color += oclusion_luz * material.especular * luz->luz_especular() * producto_especular;
+			color += oclusion_luz * atenuacion * material.especular * luz->luz_especular() * producto_especular;
 		}
 
 		// Calcular componentes de reflexión y transparencia si corresponde,

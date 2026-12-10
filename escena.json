@@ -1,9 +1,9 @@
 {
 	"largo_imagen": 2000,
 	"alto_imagen": 2000,
-	"recursion": 5,
-	"celdas_para_aliasing": 2,
-	"cantidad_de_hilos": 6,
+	"recursion": 4,
+	"celdas_para_aliasing": 4,
+	"cantidad_de_hilos": 4,
 	"posicion_camara": [0, 0, 0],
 	"direccion_vista": [0, 0, 1.2],
 	"direccion_arriba": [0, 1, 0],
@@ -12,12 +12,12 @@
 	"luces": [
 		{
 			"posicion": [0.5, 3, 8.5],
-			"difusa": [110, 110, 110],
+			"difusa": [200, 200, 200],
 			"especular": [80, 80, 80]
 		},
 		{
 			"posicion": [-0.5, 3, 12.5],
-			"difusa": [110, 110, 110],
+			"difusa": [200, 200, 200],
 			"especular": [80, 80, 80]
 		}
 	],

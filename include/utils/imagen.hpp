@@ -4,7 +4,7 @@
 #include <string>
 
 #include <utils/color.hpp>
-#include <FreeImage.h>
+#include <Freeimage/FreeImage.h>
 
 class Imagen {
 	int largo, alto;
