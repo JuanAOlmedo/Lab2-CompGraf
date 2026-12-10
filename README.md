@@ -1,5 +1,5 @@
 # Whitted Ray Tracing
-Implementa el algoritmo de Whitted Ray Tracing, como parte del laboratorio de la materia Computación Gráfica.
+Implementa el algoritmo para ray tracing de Whitted en CPU, como parte del laboratorio de la materia Computación Gráfica.
 
 <img width="2000" height="2000" alt="Imagen renderizada con el proyecto" src="https://github.com/user-attachments/assets/de1a7f04-8711-43eb-ab01-7976a7f37317" />
 
